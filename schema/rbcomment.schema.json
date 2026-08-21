@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/goropikari/rbcomment/blob/main/schema/rbcomment.schema.json",
+  "title": "rbcomment comment record",
+  "description": "A single JSON Lines record emitted by rbcomment.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "path",
+    "comment",
+    "comment_start_line",
+    "comment_end_line",
+    "code_context",
+    "code_start_line",
+    "code_end_line",
+    "is_doc",
+    "tags",
+    "symbol_name",
+    "symbol_kind",
+    "total_file_lines"
+  ],
+  "properties": {
+    "path": {
+      "type": "string",
+      "description": "Path to the Ruby source file."
+    },
+    "comment": {
+      "type": "string",
+      "description": "Comment text without the Ruby comment marker."
+    },
+    "comment_start_line": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "One-based first line of the comment."
+    },
+    "comment_end_line": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "One-based last line of the comment."
+    },
+    "code_context": {
+      "type": "string",
+      "description": "Code context following the comment, joined with newlines."
+    },
+    "code_start_line": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "One-based first line represented by code_context."
+    },
+    "code_end_line": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "One-based last line represented by code_context; one less than code_start_line when context is empty."
+    },
+    "is_doc": {
+      "type": "boolean",
+      "description": "Whether the comment is associated with the following declaration."
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Configured tags found in the comment."
+    },
+    "symbol_name": {
+      "type": ["string", "null"],
+      "description": "Associated Ruby symbol name, or null when there is no association."
+    },
+    "symbol_kind": {
+      "type": ["string", "null"],
+      "description": "Associated Ruby symbol kind, or null when there is no association."
+    },
+    "total_file_lines": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Total number of lines in the Ruby source file."
+    }
+  }
+}

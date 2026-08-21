@@ -1,18 +1,18 @@
 # rbcomment
 
-Ruby のコメントを抽出し、レビューやコード分析で扱いやすい JSON Lines として出力する CLI です。[gocomment](https://github.com/goropikari/gocomment) の Ruby 向け実装として、Tree-sitter Ruby でソースコードを解析します。
+Extract comments from Ruby source code as review-ready JSON Lines. rbcomment is the Ruby-oriented counterpart to [gocomment](https://github.com/goropikari/gocomment) and uses Tree-sitter Ruby.
 
-Go のバイナリとして配布するため、実行時に Ruby や gem は必要ありません。
+It is distributed as a Go binary, so Ruby and gems are not required at runtime.
 
-## インストール
+日本語: [README.ja.md](README.ja.md)
 
-Go がインストールされている場合は、次のコマンドでインストールできます。
+## Installation
 
 ```sh
 go install github.com/goropikari/rbcomment/cmd/rbcomment@latest
 ```
 
-または、リポジトリを取得してビルドします。
+Or build from source:
 
 ```sh
 git clone https://github.com/goropikari/rbcomment.git
@@ -20,79 +20,40 @@ cd rbcomment
 go build -o rbcomment ./cmd/rbcomment
 ```
 
-## 使い方
+## Usage
 
-ファイル、ディレクトリ、または標準入力からパスを受け取ります。出力は 1 コメント 1 行の JSON Lines です。
+Input can be Ruby files, directories, or paths read from standard input. Output is one JSON object per comment as JSON Lines.
 
 ```sh
-# Ruby ファイルを解析
 rbcomment app/models/user.rb
-
-# ディレクトリを再帰的に解析
 rbcomment app/
-
-# 標準入力からパスを受け取る
 printf '%s\n' app/models/user.rb | rbcomment
-
-# TODO / FIXME などのタグ付きコメントだけを抽出
 rbcomment --mode tagged --tags TODO,FIXME app/
-
-# ドキュメントコメントだけを抽出
 rbcomment --mode doc lib/
-
-# Git の変更行に関係するコメントだけを抽出
 rbcomment diff
 ```
 
-### モード
+Modes are `all` (default), `doc`, and `tagged`. Code context contains the following three lines by default; use `--context-lines` to change it. `--strict` makes file and parse errors return a non-zero status.
 
-- `all`：すべてのコメント（デフォルト）
-- `doc`：直後のクラス、モジュール、メソッドなどに関連するドキュメントコメント
-- `tagged`：`TODO`、`FIXME`、`NOTE` など指定したタグを含むコメント
+Use `rbcomment diff [ref] [-- path ...]` to emit comments overlapping changed Git lines. The default ref is `HEAD`.
 
-コードコンテキストはデフォルトでコメントの後ろ 3 行です。変更できます。
+## Configuration
 
-```sh
-rbcomment --context-lines 1 app/models/user.rb
-rbcomment --strict app/models/user.rb
-```
-
-`--strict` を指定すると、解析エラーが発生した場合に終了ステータスが 0 以外になります。
-
-## 設定
-
-プロジェクトルートの `.rbcomment.yaml`、または `~/.rbcomment/config.yaml` を自動的に読み込みます。`--config` で明示的な設定ファイルも指定できます。
+rbcomment loads `.rbcomment.yaml` from the project root or `~/.rbcomment/config.yaml`. Use `--config` to select another file.
 
 ```yaml
 mode: tagged
-tags:
-  - TODO
-  - FIXME
+tags: [TODO, FIXME]
 context_lines: 1
-exclude:
-  - vendor
-  - tmp
-exclude_comments:
-  - "# generated"
+exclude: [vendor, tmp]
+exclude_comments: ["# generated"]
 ```
 
-CLI オプションは設定ファイルの値より優先されます。`exclude` には再帰探索から除外するディレクトリ名、`exclude_comments` には完全一致で除外するコメント本文を指定します。
+## Output schema
 
-## JSON Lines の主なフィールド
+Each JSON Lines record conforms to [`schema/rbcomment.schema.json`](schema/rbcomment.schema.json). It contains the source path, comment text and line range, code context and line range, tags, documentation status, associated symbol, and total file lines.
 
-各行には次の情報が含まれます。
-
-- `path`：Ruby ファイルのパス
-- `comment`：コメント本文
-- `comment_start_line` / `comment_end_line`：コメントの行範囲
-- `code_context`：コメントに続くコードコンテキスト
-- `code_start_line` / `code_end_line`：コードコンテキストの行範囲
-- `is_doc`：ドキュメントコメントかどうか
-- `tags`：検出されたタグ
-- `symbol_name` / `symbol_kind`：関連するシンボル
-- `total_file_lines`：ファイル総行数
-
-## 開発
+## Development
 
 ```sh
 make fmt
@@ -101,4 +62,4 @@ make test
 make build
 ```
 
-Tree-sitter Ruby の文法を使っているため、Ruby の構文を Ruby ランタイムなしで解析できます。
+Ruby syntax is parsed with Tree-sitter, without requiring a Ruby runtime.

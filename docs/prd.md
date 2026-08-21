@@ -193,5 +193,18 @@ rbcomment diff main...feature -- lib app
 ### 代表的な出力例
 
 ```json
-{"path":"lib/example.rb","comment":"TODO: clarify this behavior","comment_start_line":12,"comment_end_line":12,"code_context":"value = 1","code_start_line":12,"code_end_line":12,"is_doc":false,"tags":["TODO"],"symbol_name":null,"symbol_kind":null,"total_file_lines":42}
+{
+  "path": "lib/example.rb",
+  "comment": "TODO: clarify this behavior",
+  "comment_start_line": 12,
+  "comment_end_line": 12,
+  "code_context": "value = 1",
+  "code_start_line": 12,
+  "code_end_line": 12,
+  "is_doc": false,
+  "tags": ["TODO"],
+  "symbol_name": null,
+  "symbol_kind": null,
+  "total_file_lines": 42
+}
 ```
