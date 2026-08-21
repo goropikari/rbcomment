@@ -1,0 +1,316 @@
+{
+  "communities": {
+    "0": [
+      "docs_prd",
+      "docs_prd_10_制約と依存関係",
+      "docs_prd_11_成功指標",
+      "docs_prd_12_リスクと例外",
+      "docs_prd_13_リリース計画",
+      "docs_prd_14_未解決事項",
+      "docs_prd_15_前提",
+      "docs_prd_16_付録",
+      "docs_prd_1_タイトル",
+      "docs_prd_2_要約",
+      "docs_prd_3_課題",
+      "docs_prd_4_目的",
+      "docs_prd_5_非対象",
+      "docs_prd_6_対象ユーザー",
+      "docs_prd_7_スコープ",
+      "docs_prd_8_ユーザーフロー",
+      "docs_prd_rbcomment_ruby版_prd",
+      "docs_prd_代表的なコマンド例",
+      "docs_prd_代表的な出力例",
+      "docs_prd_第1版で保留するもの",
+      "docs_prd_第1版に含めるもの"
+    ],
+    "1": [
+      "app_options",
+      "cmd_rbcomment_main",
+      "cmd_rbcomment_main_main",
+      "internal_app_app",
+      "internal_app_app_collectfiles",
+      "internal_app_app_excludeddir",
+      "internal_app_app_extractdifffiles",
+      "internal_app_app_extractfiles",
+      "internal_app_app_hasflag",
+      "internal_app_app_parsechangedlines",
+      "internal_app_app_parserange",
+      "internal_app_app_readpaths",
+      "internal_app_app_run",
+      "internal_app_app_rundiff",
+      "internal_app_app_runpaths",
+      "internal_app_app_split",
+      "internal_app_app_stdinhasdata",
+      "reader",
+      "writer"
+    ],
+    "2": [
+      "internal_model_model",
+      "internal_parser_parser",
+      "internal_parser_parser_associate",
+      "internal_parser_parser_codecontext",
+      "internal_parser_parser_collect",
+      "internal_parser_parser_commenttext",
+      "internal_parser_parser_declarationkind",
+      "internal_parser_parser_excluded",
+      "internal_parser_parser_findtags",
+      "internal_parser_parser_groupcomments",
+      "model_comment",
+      "node",
+      "parser_options",
+      "parser_parser",
+      "parser_parser_parse",
+      "parser_syntaxnode"
+    ],
+    "3": [
+      "testing_testing_guidelines",
+      "testing_アサーション",
+      "testing_エンドツーエンドテスト",
+      "testing_テストの命名",
+      "testing_テストの構成",
+      "testing_テストの選び方",
+      "testing_テスト作成チェックリスト",
+      "testing_一時データとクリーンアップ",
+      "testing_依存の差し替え",
+      "testing_単体テスト",
+      "testing_基本方針",
+      "testing_失敗系と境界値",
+      "testing_実行と変更時の必須チェック",
+      "testing_決定性と並行性",
+      "testing_統合テスト"
+    ],
+    "4": [
+      "implementation_orchestrator_implementation_plan",
+      "implementation_orchestrator_implementation_plan_acceptance_and_validation",
+      "implementation_orchestrator_implementation_plan_change_size_and_staging",
+      "implementation_orchestrator_implementation_plan_change_summary",
+      "implementation_orchestrator_implementation_plan_completion_evidence",
+      "implementation_orchestrator_implementation_plan_decision_gates",
+      "implementation_orchestrator_implementation_plan_implementation_plan",
+      "implementation_orchestrator_implementation_plan_implementation_steps",
+      "implementation_orchestrator_implementation_plan_required_route_decision",
+      "implementation_orchestrator_implementation_plan_risk_and_decision_analysis",
+      "implementation_orchestrator_implementation_plan_selected_skills"
+    ],
+    "5": [
+      "agents",
+      "agents_agents_md",
+      "agents_change_size_guidance_800_lines",
+      "agents_development",
+      "agents_graphify",
+      "agents_pull_requests",
+      "agents_testing",
+      "testing"
+    ],
+    "6": [
+      "config_file",
+      "internal_config_config",
+      "internal_config_config_discover",
+      "internal_config_config_load",
+      "internal_config_config_merge",
+      "internal_config_config_normalize",
+      "internal_config_config_userconfigpath"
+    ],
+    "7": [
+      "docs_prd_9_1_入力と走査",
+      "docs_prd_9_2_コメント抽出",
+      "docs_prd_9_3_シンボル関連付け",
+      "docs_prd_9_4_jsonl出力",
+      "docs_prd_9_5_設定とエラー",
+      "docs_prd_9_6_git差分",
+      "docs_prd_9_機能要件"
+    ],
+    "8": [
+      "internal_app_app_test",
+      "internal_app_app_test_go_t",
+      "internal_app_app_test_rungit",
+      "internal_app_app_test_testrundiff"
+    ],
+    "9": [
+      "readme",
+      "readme_build",
+      "readme_rbcomment",
+      "readme_usage"
+    ],
+    "10": [
+      "internal_parser_parser_test",
+      "internal_parser_parser_test_go_t",
+      "internal_parser_parser_test_testparsemodes",
+      "internal_parser_parser_test_testparserubycomments"
+    ],
+    "11": [
+      "quality_readme",
+      "quality_readme_repository_quality_state"
+    ],
+    "12": [
+      "testdata_sample",
+      "testdata_sample_greeter",
+      "testdata_sample_greeter_hello"
+    ],
+    "13": [
+      "pkg_github_com_goropikari_rbcomment"
+    ]
+  },
+  "cohesion": {
+    "0": 0.09523809523809523,
+    "1": 0.23976608187134502,
+    "2": 0.25,
+    "3": 0.13333333333333333,
+    "4": 0.18181818181818182,
+    "5": 0.25,
+    "6": 0.5238095238095238,
+    "7": 0.2857142857142857,
+    "8": 0.6666666666666666,
+    "9": 0.5,
+    "10": 0.6666666666666666,
+    "11": 1.0,
+    "12": 0.6666666666666666,
+    "13": 1.0
+  },
+  "gods": [
+    {
+      "id": "docs_prd_rbcomment_ruby版_prd",
+      "label": "rbcomment Ruby版 PRD",
+      "degree": 17
+    },
+    {
+      "id": "testing_testing_guidelines",
+      "label": "Testing Guidelines",
+      "degree": 12
+    },
+    {
+      "id": "internal_app_app_runpaths",
+      "label": "runPaths()",
+      "degree": 11
+    },
+    {
+      "id": "implementation_orchestrator_implementation_plan_implementation_plan",
+      "label": "Implementation Plan",
+      "degree": 10
+    },
+    {
+      "id": "internal_app_app_rundiff",
+      "label": "runDiff()",
+      "degree": 10
+    },
+    {
+      "id": "internal_app_app_run",
+      "label": "Run()",
+      "degree": 9
+    },
+    {
+      "id": "docs_prd_9_機能要件",
+      "label": "9. 機能要件",
+      "degree": 7
+    },
+    {
+      "id": "config_file",
+      "label": "File",
+      "degree": 6
+    },
+    {
+      "id": "internal_config_config_discover",
+      "label": "Discover()",
+      "degree": 6
+    },
+    {
+      "id": "internal_parser_parser_collect",
+      "label": "collect()",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "main()",
+      "target": "Run()",
+      "source_files": [
+        "cmd/rbcomment/main.go",
+        "internal/app/app.go"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `main()` unexpectedly reaches hub `Run()`"
+    },
+    {
+      "source": "TestRunDiff()",
+      "target": "Run()",
+      "source_files": [
+        "internal/app/app_test.go",
+        "internal/app/app.go"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "runPaths()",
+      "target": "Discover()",
+      "source_files": [
+        "internal/app/app.go",
+        "internal/config/config.go"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "runPaths()",
+      "target": "Merge()",
+      "source_files": [
+        "internal/app/app.go",
+        "internal/config/config.go"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "runDiff()",
+      "target": "Discover()",
+      "source_files": [
+        "internal/app/app.go",
+        "internal/config/config.go"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `rbcomment Ruby版 PRD` connect `rbcomment Ruby版 PRD` to `9. 機能要件`?",
+      "why": "High betweenness centrality (0.045) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Testing Guidelines` connect `Testing Guidelines` to `AGENTS.md`?",
+      "why": "High betweenness centrality (0.027) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Run()` connect `app.go` to `TestRunDiff`?",
+      "why": "High betweenness centrality (0.021) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 2 inferred relationships involving `runPaths()` (e.g. with `Discover()` and `Merge()`) actually correct?",
+      "why": "`runPaths()` has 2 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 2 inferred relationships involving `runDiff()` (e.g. with `Discover()` and `Merge()`) actually correct?",
+      "why": "`runDiff()` has 2 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `Change summary`, `Risk and decision analysis`, `Required route decision` to the rest of the system?",
+      "why": "53 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `rbcomment Ruby版 PRD` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

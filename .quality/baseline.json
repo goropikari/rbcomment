@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "baseline_version": "1.0.0",
+  "repository": {
+    "root": "."
+  },
+  "quality_model": {
+    "document": "docs/quality-model.md",
+    "version": "1.0.0",
+    "scope": "Go CLI for Tree-sitter-based Ruby comment extraction",
+    "factors": [
+      "cli_contract_reliability",
+      "ruby_extraction_accuracy",
+      "responsibility_separation",
+      "safe_input_and_error_handling",
+      "reproducible_binary_build"
+    ],
+    "policy_boundary": "This model defines measures and evidence; required status, severity, and thresholds remain in this baseline."
+  },
+  "repository_tools": [],
+  "analysis_skills": [
+    {
+      "name": "requirements-review",
+      "applied": false,
+      "evidence": "Apply during repository analysis and record evidence."
+    },
+    {
+      "name": "architecture-review",
+      "applied": false,
+      "evidence": "Apply during repository analysis and record evidence."
+    },
+    {
+      "name": "change-impact-review",
+      "applied": false,
+      "evidence": "Apply during repository analysis and record evidence."
+    },
+    {
+      "name": "security-review",
+      "applied": false,
+      "evidence": "Apply during repository analysis and record evidence."
+    },
+    {
+      "name": "whitebox-risk-based-test",
+      "applied": false,
+      "evidence": "Apply during repository analysis and record evidence."
+    }
+  ],
+  "mechanical_checks": [
+    {
+      "id": "go-test",
+      "command": "env GOCACHE=/tmp/rbcomment-quality-cache go test ./...",
+      "required": true,
+      "when": "Go module"
+    },
+    {
+      "id": "go-vet",
+      "command": "env GOCACHE=/tmp/rbcomment-quality-cache go vet -buildvcs=false ./...",
+      "required": true,
+      "when": "Go module"
+    },
+    {
+      "id": "go-build",
+      "command": "env GOCACHE=/tmp/rbcomment-quality-cache go build -buildvcs=false ./cmd/rbcomment",
+      "required": true,
+      "when": "Go module"
+    },
+    {
+      "id": "go-race",
+      "command": "env GOCACHE=/tmp/rbcomment-quality-cache go test -race ./...",
+      "required": true,
+      "when": "Go module"
+    },
+    {
+      "id": "golangci-lint",
+      "command": "make lint",
+      "required": true,
+      "when": "golangci configuration"
+    }
+  ],
+  "must_quality": [
+    {
+      "id": "requirements",
+      "rule": "Requested behavior is satisfied and demonstrated by tests or evidence",
+      "severity": "critical"
+    },
+    {
+      "id": "regression",
+      "rule": "Existing supported behavior is not unintentionally broken",
+      "severity": "critical"
+    },
+    {
+      "id": "repository-conventions",
+      "rule": "Repository-local guidance and public contracts are respected",
+      "severity": "major"
+    },
+    {
+      "id": "security",
+      "rule": "No critical security defect is introduced",
+      "severity": "critical"
+    }
+  ],
+  "performance_quality": [
+    {
+      "id": "simplicity",
+      "rule": "Prefer the smallest understandable change",
+      "severity": "non_blocking"
+    },
+    {
+      "id": "maintainability",
+      "rule": "Keep responsibilities, names, and tests easy to evolve",
+      "severity": "non_blocking"
+    }
+  ],
+  "critical_defects": [
+    "Security compromise or secret exposure",
+    "Data loss, corruption, or unsafe migration",
+    "Required behavior missing or public API broken without approval"
+  ],
+  "assumptions": [
+    "Discovered commands must be reviewed before the first gate run."
+  ]
+}

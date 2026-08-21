@@ -1,0 +1,102 @@
+{
+  ".implementation-orchestrator/evidence.json": {
+    "mtime": 1787322413.9022925,
+    "ast_hash": "1eac1c766fe0f40d6bf539e3bcaab550",
+    "semantic_hash": ""
+  },
+  ".quality/baseline.json": {
+    "mtime": 1787320936.678736,
+    "ast_hash": "71a404a7ba578921f3c2749e2cc66897",
+    "semantic_hash": ""
+  },
+  "cmd/rbcomment/main.go": {
+    "mtime": 1787317062.683942,
+    "ast_hash": "ff0e959251ac496f85464dae69142933",
+    "semantic_hash": "ff0e959251ac496f85464dae69142933"
+  },
+  "go.mod": {
+    "mtime": 1787322158.470368,
+    "ast_hash": "9b39ae3dbc33b4f5652b57322915994c",
+    "semantic_hash": ""
+  },
+  "internal/app/app.go": {
+    "mtime": 1787322070.022395,
+    "ast_hash": "42c1dea204464e213f6e7aac532f8c04",
+    "semantic_hash": ""
+  },
+  "internal/config/config.go": {
+    "mtime": 1787317696.7597501,
+    "ast_hash": "f7e236cefbbfaebdf7d80328d2e0a6ec",
+    "semantic_hash": "f7e236cefbbfaebdf7d80328d2e0a6ec"
+  },
+  "internal/model/model.go": {
+    "mtime": 1787317079.675937,
+    "ast_hash": "770277ee1315ed08a242f29408fe7448",
+    "semantic_hash": "770277ee1315ed08a242f29408fe7448"
+  },
+  "internal/parser/parser.go": {
+    "mtime": 1787321228.6106472,
+    "ast_hash": "ba5cd9c1e2124bbf2d3c4e8b7be290ea",
+    "semantic_hash": ""
+  },
+  "internal/parser/parser_test.go": {
+    "mtime": 1787321223.8506484,
+    "ast_hash": "0e2eac3ad0566c6072cd5be0e45d7d78",
+    "semantic_hash": ""
+  },
+  "testdata/sample.rb": {
+    "mtime": 1787321057.6466994,
+    "ast_hash": "6ec727fe8fcfc29a8c66b238cc441bcb",
+    "semantic_hash": ""
+  },
+  ".golangci.yml": {
+    "mtime": 1787317691.7077518,
+    "ast_hash": "f028b0b2574d328a9dbb1c5091fe4f03",
+    "semantic_hash": ""
+  },
+  ".implementation-orchestrator/implementation-plan.md": {
+    "mtime": 1787322386.838299,
+    "ast_hash": "65b655c6e4638b68c019f9aeec7dfe7b",
+    "semantic_hash": ""
+  },
+  ".quality/README.md": {
+    "mtime": 1787317230.7318916,
+    "ast_hash": "b02d7cfd8ade1ed5e9020b0834088447",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1787317231.6118913,
+    "ast_hash": "ad308c2d803e21898319d2c5198004fe",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1787321855.7624605,
+    "ast_hash": "fd36a4192ac91db8975f5442c2884512",
+    "semantic_hash": ""
+  },
+  "TESTING.md": {
+    "mtime": 1787317252.947885,
+    "ast_hash": "fe2bacff24be0a72028ae5b13273002a",
+    "semantic_hash": ""
+  },
+  "docs/prd.md": {
+    "mtime": 1787316775.8320222,
+    "ast_hash": "c1fe573c8c31860e0aa94dcb30eb0694",
+    "semantic_hash": ""
+  },
+  "internal/app/app_test.go": {
+    "mtime": 1787322449.214282,
+    "ast_hash": "2db1055211260ca553b6deab0f24eb68",
+    "semantic_hash": ""
+  },
+  "docs/quality-model.md": {
+    "mtime": 1787320936.586736,
+    "ast_hash": "d3d568e2af772c2ebce94708181c50b9",
+    "semantic_hash": ""
+  },
+  "internal/app/command.go": {
+    "mtime": 1787322453.2942808,
+    "ast_hash": "e643e9f8dfad5f15067cbb401c3daabc",
+    "semantic_hash": ""
+  }
+}

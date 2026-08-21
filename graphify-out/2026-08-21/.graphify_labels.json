@@ -1,0 +1,16 @@
+{
+  "0": "rbcomment Ruby版 PRD",
+  "1": "app.go",
+  "2": "parser.go",
+  "3": "Testing Guidelines",
+  "4": "Implementation Plan",
+  "5": "NewCommand",
+  "7": "9. 機能要件",
+  "8": "TestRunDiff",
+  "9": "rbcomment",
+  "10": "parser_test.go",
+  "11": ".quality/README.md",
+  "12": "SampleApp::Greeter",
+  "13": "github.com/goropikari/rbcomment",
+  "14": "GQM"
+}

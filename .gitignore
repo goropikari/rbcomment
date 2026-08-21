@@ -1,0 +1,29 @@
+# Go build artifacts
+/rbcomment
+*.exe
+*.out
+*.test
+
+# Coverage and profiling
+coverage.out
+coverage.html
+*.prof
+
+# Local tooling caches
+.cache/
+.tmp/
+
+# Graphify local-only cost report; graphify-out itself is shared with the team
+/graphify-out/cost.json
+/graphify-out/cache
+
+# Quality gate run state and generated context
+.quality/state.json
+.quality/.cache/
+
+# Local editor and OS files
+.DS_Store
+/.idea/
+/.vscode/
+*.swp
+*.swo
